@@ -493,5 +493,4 @@ Five Kaggle datasets are used. A Kaggle account and API key are required.
 | `sujaldhanwani/fao-crop-dataset` | FAO crop statistics |
 | `arjunyadav99/indian-agricultural-mandi-prices-20232025` | Mandi price data |
 | `kevinmathewsgeorge/india-drought-analysis-data-2000-2023` | Drought and weather data |
-#   f a r m e r z  
- 
+#
